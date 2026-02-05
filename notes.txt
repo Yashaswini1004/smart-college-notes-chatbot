@@ -1,0 +1,14 @@
+Artificial Intelligence (AI) is the simulation of human intelligence in machines.
+AI enables machines to think, learn, and solve problems.
+
+Machine Learning is a subset of AI that allows systems to learn from data
+without being explicitly programmed.
+
+Deep Learning is a type of Machine Learning that uses neural networks
+with multiple layers.
+
+Internet of Things (IoT) refers to physical devices connected to the internet
+that collect and exchange data.
+
+Cloud Computing provides on-demand computing resources such as servers,
+storage, and databases over the internet.
